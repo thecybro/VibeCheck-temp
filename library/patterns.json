@@ -1,0 +1,105 @@
+{
+    "anger": [
+        "hate", "furious", "outraged", "rage", "fury", "wrath", "irate",
+        "livid", "pissed off", "enraged", "infuriated", "fuming",
+        "seething", "fed up", "yelling", "screaming", "ranting",
+        "damn you", "bullshit", "wtf", "ffs", "dumbass", "jerk",
+        "clown", "scumbag", "imbecile", "pathetic", "idiot", "moron",
+        "shut up", "go to hell", "wrathful", "incensed", "indignant",
+        "exasperated", "belligerent", "spiteful", "vindictive", "grudge",
+        "hostility", "tantrum", "meltdown", "blowup", "triggered",
+        "abrasive", "snarky", "taunting", "jeering", "belittling", "demeaning"
+    ],
+    
+    "toxicity": [
+        "fuck you", "go fuck yourself", "piece of shit", "abusive", 
+        "bullying", "callous", "cruel", "cruelty", "degrading", 
+        "despicable", "disgraceful", "humiliate", "hypocrite", 
+        "manipulative", "menacing", "oppressive", "poisonous", 
+        "repulsive", "repugnant", "ruthless", "savage", "scammer", 
+        "scheming", "slander", "vicious", "vile", "vulgar", "wicked", 
+        "wretched", "harassment", "exploitation", "malicious", "trash", 
+        "garbage", "scum", "filth", "subhuman", "vermin", "parasite", 
+        "disease", "cancer", "plague", "rot", "waste of space", 
+        "fucking idiot", "stupid bitch", "ugly bitch", "fucking loser", 
+        "stupid cunt", "fucking whore", "dirty whore", "slut", 
+        "racist", "racism", "sexist", "sexism", "homophobic", 
+        "transphobic", "bigot", "nazi", "fascist", "white supremacist", 
+        "extremist", "hate group"
+    ],
+    
+    "sadness": [
+        "depressed", "hopeless", "devastated", "heartbroken",
+        "sobbing", "give up", "depression", "brokenhearted",
+        "melancholy", "grief", "grieving", "lonely", "loneliness", 
+        "isolated", "hollow", "helplessness", "despair", "desperate", 
+        "crushed", "shattered", "defeated", "remorse", "remorseful",
+        "abandoned", "rejected", "neglected", "withdrawn", "numb", 
+        "mourning", "bleak", "woeful", "mournful", "i hate my life", 
+        "feeling empty", "no reason to live", "i hope you die", 
+        "hope you get shot", "suicide", "suicidal", "self-harm", 
+        "cutting", "slit wrists", "overdose", "end my life", 
+        "kill myself", "want to die", "end it all", "you should be dead",
+        "world is better without you", "dont deserve to live"
+    ],
+    
+    "aggression": [
+        "fight", "attack", "beat", "hit", "punch", "kick", "strike", 
+        "slam", "bash", "thrash", "smash", "crush", "destroy", 
+        "obliterate", "annihilate", "wreck", "ruin", "demolish", 
+        "decimate", "shred", "rip apart", "tear apart", "dominate", 
+        "conquer", "defeat", "overpower", "stomp", "squash", "wipe out",
+        "take down", "bring down", "come for you", "watch your back",
+        "you will regret", "make you pay", "end you", "destroy you",
+        "face me", "come at me", "bring it", "try me", "i dare you",
+        "i will find you", "im coming for you", "kill", "murder", 
+        "slaughter", "massacre", "shoot", "stab", "bomb", "blow up",
+        "assault", "brutalize", "torture", "torment", "violent",
+        "violence", "retaliate", "vengeance", "ill fuck you up",
+        "gonna fuck you up", "beat the shit out of you", "knock you out",
+        "beat your ass", "kick your ass", "break your face"
+    ],
+    
+    "negativity": [
+        "worst ever", "complete disaster", "utter failure",
+        "catastrophic", "ruined everything", "never works",
+        "absolutely terrible", "total waste", "beyond repair",
+        "deeply flawed", "fundamentally broken", "irredeemably bad",
+        "thoroughly disgusting", "everything is wrong", "nothing ever works",
+        "this is hopeless", "completely useless", "what a disaster",
+        "epic fail", "you suck", "youre trash", "youre garbage",
+        "youre a waste", "nobody likes you", "no one cares about you",
+        "youre worthless", "should be banned", "deserves to suffer",
+        "i hope you suffer", "go cry", "cry more", "fraud", "fake",
+        "coward", "weak", "spineless", "gutless", "pawn", "puppet",
+        "tool", "lap dog", "bootlicker", "expose you", "call you out",
+        "you are nothing", "get rekt", "bodied", "rip bozo", "you lose",
+        "youre done", "finished", "career over", "never recover", 
+        "done for", "you got clapped", "deleted"
+    ],
+    
+    "fear": [
+        "terrified", "horrifying", "nightmare", "panic attack",
+        "filled with dread", "paralyzed with fear", "traumatized",
+        "paranoid", "paranoia", "phobia", "haunted", "sinister",
+        "ominous", "foreboding", "doomed", "i am scared",
+        "i am terrified", "i can't escape", "i feel trapped",
+        "i'm being stalked", "i fear for my life", "stalker",
+        "stalking", "threaten", "threat", "intimidate", "coerce",
+        "dox", "swat", "hack you", "ill find you", "you cant hide",
+        "nowhere to run", "watch your back", "coming for you",
+        "i will find you", "im coming for you"
+    ],
+    
+    "spam": [
+        "click here now", "free money", "dm for info",
+        "check my bio", "limited time offer", "act now",
+        "buy now", "guaranteed profit", "risk free",
+        "make money fast", "easy cash", "work from home",
+        "passive income", "double your money", "earn fast",
+        "get rich quick", "exclusive deal", "amazing opportunity",
+        "secret method", "hidden trick", "miracle formula",
+        "follow back follow", "follow for follow",
+        "sub4sub", "like4like", "f4f", "l4l"
+    ]
+}
